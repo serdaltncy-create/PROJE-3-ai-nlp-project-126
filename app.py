@@ -16,21 +16,21 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-    .stApp { background: #f6f8fc; }
-    [data-testid="stSidebar"] { background: #13233a; }
-    [data-testid="stSidebar"] * { color: #eef4ff; }
+    .stApp { background: #fffbeb; }
+    [data-testid="stSidebar"] { background: #4a3909; }
+    [data-testid="stSidebar"] * { color: #fff8e1; }
     .hero {
         padding: 1.2rem 1.4rem;
         border-radius: 16px;
-        background: linear-gradient(135deg, #15345b 0%, #315f9a 100%);
+        background: linear-gradient(135deg, #6d4c00 0%, #c18a00 100%);
         color: white;
         margin-bottom: 1rem;
     }
     .hero h1 { margin: 0; color: white; font-size: 2rem; }
-    .hero p { margin: 0.35rem 0 0; color: #dbe8f7; }
+    .hero p { margin: 0.35rem 0 0; color: #fff1c2; }
     [data-testid="stMetric"] {
-        background: white;
-        border: 1px solid #e5ebf3;
+        background: #fffdf5;
+        border: 1px solid #ead9a4;
         border-radius: 12px;
         padding: 0.75rem;
     }
