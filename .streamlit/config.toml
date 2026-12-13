@@ -9,14 +9,3 @@ font = "sans-serif"
 [server]
 headless = true
 runOnSave = true
-[theme]
-base = "light"
-primaryColor = "#315f9a"
-backgroundColor = "#f6f8fc"
-secondaryBackgroundColor = "#eef3f8"
-textColor = "#13233a"
-font = "sans-serif"
-
-[server]
-headless = true
-runOnSave = true
